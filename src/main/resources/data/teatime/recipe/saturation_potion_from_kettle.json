@@ -5,22 +5,22 @@
 
   "base": {
     "id": "minecraft:potion",
-    "components": {"minecraft:potion_contents":"minecraft:slow_falling"},
-    "count":1
+    "count":1,
+    "components": {"minecraft:potion_contents": "minecraft:awkward"}
   },
 
-  "ingredient": {"item": "minecraft:fermented_spider_eye"},
+  "ingredient": {"item": "minecraft:honey_bottle"},
 
   "result": {
     "components": {
 
       "minecraft:potion_contents": {
         "potion": "minecraft:awkward",
-        "custom_color": 13745240,
+        "custom_color": 16305486,
 
         "custom_effects": [
           {
-            "id": "minecraft:levitation",
+            "id": "minecraft:saturation",
             "duration": 1200,
             "ambient": false,
             "show_particles": true,
@@ -28,7 +28,7 @@
           }
         ]
       },
-      "minecraft:item_name": "\"Potion of Levitation\""
+      "minecraft:item_name": "\"Potion of Satiation\""
     },
     "count": 1,
     "id": "minecraft:potion"

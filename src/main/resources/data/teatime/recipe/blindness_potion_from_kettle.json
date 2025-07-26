@@ -16,7 +16,7 @@
 
       "minecraft:potion_contents": {
         "potion": "minecraft:awkward",
-        "custom_color": 13745240,
+        "custom_color": 1205,
 
         "custom_effects": [
           {
@@ -28,7 +28,7 @@
           }
         ]
       },
-      "minecraft:item_name": "\"Potion of Blinding\""
+      "minecraft:item_name": "\"Potion of Blindness\""
     },
     "count": 1,
     "id": "minecraft:potion"

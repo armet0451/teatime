@@ -5,30 +5,30 @@
 
   "base": {
     "id": "minecraft:potion",
-    "count":1,
-    "components": {"minecraft:potion_contents": "minecraft:awkward"}
+    "components": {"minecraft:potion_contents":"minecraft:slow_falling"},
+    "count":1
   },
 
-  "ingredient": {"item": "minecraft:armadillo_scute"},
+  "ingredient": {"item": "minecraft:fermented_spider_eye"},
 
   "result": {
     "components": {
 
       "minecraft:potion_contents": {
         "potion": "minecraft:awkward",
-        "custom_color": 0,
+        "custom_color": 16692465,
 
         "custom_effects": [
           {
-            "id": "minecraft:resistance",
-            "duration": 2400,
+            "id": "minecraft:levitation",
+            "duration": 1200,
             "ambient": false,
             "show_particles": true,
             "show_icon": true
           }
         ]
       },
-      "minecraft:item_name": "\"Potion of Resistance\""
+      "minecraft:item_name": "\"Potion of Levitation\""
     },
     "count": 1,
     "id": "minecraft:potion"

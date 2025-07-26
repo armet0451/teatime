@@ -9,26 +9,26 @@
     "components": {"minecraft:potion_contents": "minecraft:awkward"}
   },
 
-  "ingredient": {"item": "minecraft:honey_bottle"},
+  "ingredient": {"item": "minecraft:armadillo_scute"},
 
   "result": {
     "components": {
 
       "minecraft:potion_contents": {
         "potion": "minecraft:awkward",
-        "custom_color": 0,
+        "custom_color": 11579568,
 
         "custom_effects": [
           {
-            "id": "minecraft:saturation",
-            "duration": 1200,
+            "id": "minecraft:resistance",
+            "duration": 2400,
             "ambient": false,
             "show_particles": true,
             "show_icon": true
           }
         ]
       },
-      "minecraft:item_name": "\"Potion of Satiation\""
+      "minecraft:item_name": "\"Potion of Resistance\""
     },
     "count": 1,
     "id": "minecraft:potion"

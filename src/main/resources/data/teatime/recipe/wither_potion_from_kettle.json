@@ -21,7 +21,7 @@
         "custom_effects": [
           {
             "id": "minecraft:wither",
-            "duration": 1200,
+            "duration": 400,
             "ambient": false,
             "show_particles": true,
             "show_icon": true
