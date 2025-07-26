@@ -1,0 +1,20 @@
+{
+  "type": "teatime:kettle",
+  "show_notification": false,
+
+
+  "base": {
+    "id": "minecraft:potion",
+    "count":1,
+    "components": {"minecraft:potion_contents":"minecraft:awkward"}
+  },
+
+  "ingredient": {"item": "minecraft:breeze_rod"},
+  
+  "result": {
+    "components": {"minecraft:potion_contents":"minecraft:wind_charged"},
+    "count": 1,
+    "id": "minecraft:potion"
+  }
+
+}

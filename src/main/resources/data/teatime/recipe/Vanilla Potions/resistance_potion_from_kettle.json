@@ -1,0 +1,37 @@
+{
+  "type": "teatime:kettle",
+  "show_notification": false,
+
+
+  "base": {
+    "id": "minecraft:potion",
+    "count":1,
+    "components": {"minecraft:potion_contents": "minecraft:awkward"}
+  },
+
+  "ingredient": {"item": "minecraft:armadillo_scute"},
+
+  "result": {
+    "components": {
+
+      "minecraft:potion_contents": {
+        "potion": "minecraft:awkward",
+        "custom_color": 0,
+
+        "custom_effects": [
+          {
+            "id": "minecraft:resistance",
+            "duration": 2400,
+            "ambient": false,
+            "show_particles": true,
+            "show_icon": true
+          }
+        ]
+      },
+      "minecraft:item_name": "\"Potion of Resistance\""
+    },
+    "count": 1,
+    "id": "minecraft:potion"
+  }
+
+}

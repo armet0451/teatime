@@ -1,0 +1,37 @@
+{
+  "type": "teatime:kettle",
+  "show_notification": false,
+
+
+  "base": {
+    "id": "minecraft:potion",
+    "count":1,
+    "components": {"minecraft:potion_contents": "minecraft:awkward"}
+  },
+
+  "ingredient": {"item": "minecraft:honey_bottle"},
+
+  "result": {
+    "components": {
+
+      "minecraft:potion_contents": {
+        "potion": "minecraft:awkward",
+        "custom_color": 0,
+
+        "custom_effects": [
+          {
+            "id": "minecraft:saturation",
+            "duration": 1200,
+            "ambient": false,
+            "show_particles": true,
+            "show_icon": true
+          }
+        ]
+      },
+      "minecraft:item_name": "\"Potion of Satiation\""
+    },
+    "count": 1,
+    "id": "minecraft:potion"
+  }
+
+}

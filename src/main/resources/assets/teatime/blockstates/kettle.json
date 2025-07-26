@@ -1,0 +1,35 @@
+{
+  "variants": {
+    "facing=north,standing=false": {
+      "model": "teatime:block/kettle"
+    },
+    "facing=south,standing=false": {
+      "model": "teatime:block/kettle",
+      "y": 180
+    },
+    "facing=east,standing=false": {
+      "model": "teatime:block/kettle",
+      "y": 90
+    },
+    "facing=west,standing=false": {
+      "model": "teatime:block/kettle",
+      "y": 270
+    },
+
+     "facing=north,standing=true": {
+      "model": "teatime:block/kettle_standing"
+    },
+    "facing=south,standing=true": {
+      "model": "teatime:block/kettle_standing",
+      "y": 180
+    },
+    "facing=east,standing=true": {
+      "model": "teatime:block/kettle_standing",
+      "y": 90
+    },
+    "facing=west,standing=true": {
+      "model": "teatime:block/kettle_standing",
+      "y": 270
+    }
+  }
+}

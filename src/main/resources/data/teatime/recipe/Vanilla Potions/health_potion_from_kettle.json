@@ -1,0 +1,20 @@
+{
+  "type": "teatime:kettle",
+  "show_notification": false,
+
+
+  "base": {
+    "id": "minecraft:potion",
+    "components": {"minecraft:potion_contents":"minecraft:awkward"},
+    "count":1
+  },
+
+  "ingredient": {"item": "minecraft:glistering_melon_slice"},
+  
+  "result": {
+    "components": {"minecraft:potion_contents":"minecraft:healing"},
+    "count": 1,
+    "id": "minecraft:potion"
+  }
+
+}

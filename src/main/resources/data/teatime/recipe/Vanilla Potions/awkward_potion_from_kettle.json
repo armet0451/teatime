@@ -1,0 +1,33 @@
+{
+  "type": "teatime:kettle",
+  "show_notification": false,
+
+
+  "base": {
+    "id": "minecraft:potion",
+    "count":1,
+    "components": {"minecraft:potion_contents": "minecraft:water"}
+  },
+
+  "ingredient": [
+    {
+      "item": "minecraft:brown_mushroom"
+    },
+    {
+      "item": "minecraft:red_mushroom"
+    },
+    {
+      "item": "minecraft:crimson_fungus"
+    },
+    {
+      "item": "minecraft:warped_fungus"
+    }
+  ],
+
+  "result": {
+    "components": {"minecraft:potion_contents":"minecraft:awkward"},
+    "count": 1,
+    "id": "minecraft:potion"
+  }
+
+}

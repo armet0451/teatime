@@ -1,0 +1,9 @@
+{
+  "kettle_whistle": {
+    "subtitle": "sounds.teatime.kettle_brew",
+    "sounds": [
+      "teatime:kettle_whistle",
+      "teatime:kettle_whistle2"
+    ]
+  }
+}

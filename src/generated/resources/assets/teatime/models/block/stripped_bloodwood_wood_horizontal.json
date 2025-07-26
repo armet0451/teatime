@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "teatime:block/stripped_bloodwood_log",
+    "side": "teatime:block/stripped_bloodwood_log"
+  }
+}

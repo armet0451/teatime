@@ -1,0 +1,56 @@
+{
+  "type": "teatime:kettle",
+  "show_notification": false,
+
+
+  "base":
+{
+  "components": {
+
+    "minecraft:potion_contents": {
+      "potion": "minecraft:awkward",
+      "custom_color": 13745240,
+
+      "custom_effects": [
+        {
+          "id": "minecraft:haste",
+          "duration": 2400,
+          "ambient": false,
+          "show_particles": true,
+          "show_icon": true
+        }
+      ]
+    },
+    "minecraft:item_name": "\"Potion of Efficiency\""
+  },
+  "count": 1,
+  "id": "minecraft:potion"
+
+  },
+
+  "ingredient": {"item": "minecraft:fermented_spider_eye"},
+
+  "result": {
+    "components": {
+
+      "minecraft:potion_contents": {
+        "potion": "minecraft:awkward",
+        "custom_color": 13745240,
+
+        "custom_effects": [
+          {
+            "id": "minecraft:mining_fatigue",
+            "duration": 1200,
+            "ambient": false,
+            "show_particles": true,
+            "show_icon": true
+          }
+        ]
+      },
+      "minecraft:item_name": "\"Potion of Fatigue\""
+    },
+    "count": 1,
+    "id": "minecraft:potion"
+  }
+
+}

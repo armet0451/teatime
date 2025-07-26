@@ -1,0 +1,20 @@
+{
+  "type": "teatime:kettle",
+  "show_notification": false,
+
+
+  "base": {
+    "id": "minecraft:potion",
+    "components": {"minecraft:potion_contents":"minecraft:swiftness"},
+    "count":1
+  },
+
+  "ingredient": {"item": "minecraft:fermented_spider_eye"},
+  
+  "result": {
+    "components": {"minecraft:potion_contents":"minecraft:slowness"},
+    "count": 1,
+    "id": "minecraft:potion"
+  }
+
+}
